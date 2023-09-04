@@ -30,8 +30,6 @@
 
 ### •	Definición del producto mínimo viable (PMV).
 ### •	Diseñar la funcionalidad de la aplicación.
-#### •	Definición del producto mínimo viable (PMV).
-### •	Diseñar la funcionalidad de la aplicación.
       1.Colores del diseño: Diseño en blanco y verde.
       2.Ideas para el diseño: Posibilidad de cambio de colores.
       3.Opción de cambio a modo oscuro.
@@ -42,13 +40,4 @@
       3.Requisitos para iniciar sesión.
 ### •	Actualizar tareas pendientes y diseño.
 ### •	Registrar las actualizaciones en GitHub.
-      1.Colores del diseño: Diseño en blanco y verde.
-      2.Ideas para el diseño: Posibilidad de cambio de colores.
-      3.Opción de cambio a modo oscuro.
-### •	Photoshop como herramienta de diseño alternativa a Figma.
-### •	Diseñar registro de usuario en la aplicación:
-      1.Mensaje de bienvenida.
-      2.Registro de Usuario.
-      3.Requisitos para iniciar sesión.
-### •	Actualizar tareas pendientes y diseño.
-### •	Registrar las actualizaciones en GitHub.
+     
