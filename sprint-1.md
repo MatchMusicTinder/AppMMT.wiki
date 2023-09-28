@@ -3,4 +3,4 @@ Enlace para diseñar diagrama de entidad-relacion [Lucid.app](https://lucid.app/
 Enlace para diseñar [Diagrama de Clases del MVP](https://app.diagrams.net/#G1dv2KzrKgbusxwTG3Jf_BkzKAGGa_Kgxf)
 
 
-[Diagrama de clases](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=DiagramaDeClasesMatchMusic.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1dv2KzrKgbusxwTG3Jf_BkzKAGGa_Kgxf%26export%3Ddownload)
+[Diagrama de clases_imagen](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=DiagramaDeClasesMatchMusic.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1dv2KzrKgbusxwTG3Jf_BkzKAGGa_Kgxf%26export%3Ddownload)
