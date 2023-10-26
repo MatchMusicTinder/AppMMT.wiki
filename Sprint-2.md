@@ -1,0 +1,1 @@
+Link del testing realizado con Selenium IDE: https://drive.google.com/file/d/1Tquq5uwph3RFLZanOtXMULl--8wBWnEy/view?usp=drive_link
